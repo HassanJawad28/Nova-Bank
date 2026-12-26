@@ -29,3 +29,30 @@ pip install -r requirements.txt
 python main.py
 ```
 The data file is created automatically when you make your first account.
+
+## Screenshots
+
+### Login and Account
+![Login](screenshots/login.png)
+![Create Account](screenshots/Create_Account.png)
+![First Login](screenshots/first_login.png)
+
+### Dashboard
+![Dashboard](screenshots/DashBoard.png)
+![Dashboard Details](screenshots/overview.png)
+
+### Deposit, Withdraw and Transfer
+![Deposit](screenshots/deposit.png)
+![Withdraw](screenshots/Withdraw.png)
+![Transfer](screenshots/transfer.png)
+
+### History and Excel Export
+![History](screenshots/History.png)
+![Export](screenshots/Exporting_ExcelFile.png)
+![Excel File](screenshots/ExcelFileWithData.png)
+
+### Settings and Themes
+![Change PIN](screenshots/PinChange.png)
+![Light Mode](screenshots/Light_Appearance.png)
+![Purple Theme](screenshots/pruple_theme.png)
+![Logout](screenshots/logout.png)
