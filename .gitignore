@@ -1,0 +1,6 @@
+accounts_data.json
+accounts_data.json.bak
+accounts_data.json.tmp
+__pycache__/
+*.pyc
+*.xlsx
