@@ -30,29 +30,29 @@ python main.py
 ```
 The data file is created automatically when you make your first account.
 
-## Screenshots
+## ScreenShots
 
 ### Login and Account
-![Login](screenshots/login.png)
-![Create Account](screenshots/Create_Account.png)
-![First Login](screenshots/first_login.png)
+![Login](ScreenShots/login.png)
+![Create Account](ScreenShots/Create_Account.png)
+![First Login](ScreenShots/first_login.png)
 
 ### Dashboard
-![Dashboard](screenshots/DashBoard.png)
-![Dashboard Details](screenshots/overview.png)
+![Dashboard](ScreenShots/DashBoard.png)
+![Dashboard Details](ScreenShots/overview.png)
 
 ### Deposit, Withdraw and Transfer
-![Deposit](screenshots/deposit.png)
-![Withdraw](screenshots/Withdraw.png)
-![Transfer](screenshots/transfer.png)
+![Deposit](ScreenShots/deposit.png)
+![Withdraw](ScreenShots/Withdraw.png)
+![Transfer](ScreenShots/transfer.png)
 
 ### History and Excel Export
-![History](screenshots/History.png)
-![Export](screenshots/Exporting_ExcelFile.png)
-![Excel File](screenshots/ExcelFileWithData.png)
+![History](ScreenShots/History.png)
+![Export](ScreenShots/Exporting_ExcelFile.png)
+![Excel File](ScreenShots/ExcelFileWithData.png)
 
 ### Settings and Themes
-![Change PIN](screenshots/PinChange.png)
-![Light Mode](screenshots/Light_Appearance.png)
-![Purple Theme](screenshots/pruple_theme.png)
-![Logout](screenshots/logout.png)
+![Change PIN](ScreenShots/PinChange.png)
+![Light Mode](ScreenShots/Light_Appearance.png)
+![Purple Theme](ScreenShots/pruple_theme.png)
+![Logout](ScreenShots/logout.png)
